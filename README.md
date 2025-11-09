@@ -12,12 +12,10 @@ https://github.com/user-attachments/assets/fea7489a-e827-4c95-80b8-f56926af6b2b
 # Prerequisites
 ## Installation
 
-We recommend using conda to install the dependencies.
+Run the installation script:
 
 ```bash
-conda env create -f environment.yml
-
-conda activate pugs
+bash install.sh
 ```
 
 ## Data Preparation

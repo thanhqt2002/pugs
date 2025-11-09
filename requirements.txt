@@ -1,0 +1,10 @@
+submodules/diff-gaussian-rasterization
+submodules/diff-gaussian-rasterization_contrastive_f
+submodules/diff-gaussian-rasterization-depth
+submodules/diff-plane-rasterization
+submodules/simple-knn
+submodules/segment-anything
+
+open-clip-torch
+openai==0.28.0
+
